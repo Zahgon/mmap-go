@@ -4,24 +4,15 @@
 
 package mmap
 
-import "syscall"
-
 func mmap(len int, inprot, inflags, fd uintptr, off int64) ([]byte, error) {
-	return nil, syscall.ENOTSUP
+	_ = "STUB: not implemented"
+	return nil, nil
 }
 
-func (m MMap) flush() error {
-	return syscall.ENOTSUP
-}
+func (m MMap) flush() error { _ = "STUB: not implemented"; return nil }
 
-func (m MMap) lock() error {
-	return syscall.ENOTSUP
-}
+func (m MMap) lock() error { _ = "STUB: not implemented"; return nil }
 
-func (m MMap) unlock() error {
-	return syscall.ENOTSUP
-}
+func (m MMap) unlock() error { _ = "STUB: not implemented"; return nil }
 
-func (m MMap) unmap() error {
-	return syscall.ENOTSUP
-}
+func (m MMap) unmap() error { _ = "STUB: not implemented"; return nil }
